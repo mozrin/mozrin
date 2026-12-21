@@ -10,11 +10,18 @@ I built my own harness for AI coding agents. The workflow starts with a design a
 
 I’m a good fit when you need to turn a messy idea into working software, improve a codebase without breaking what already works, or help your team use AI without trading away engineering discipline.
 
-## Public work you can inspect
+## Selected projects
+
+### Public work you can inspect
 
 - **[TESS Candidate Finder](https://github.com/mozrin/tess-candidate-finder)** · A reproducible Python workflow for finding transit-like signals in real TESS light curves. Its documented validation suite recovers the published periods of ten known planets. It flags candidates for follow-up; it doesn’t claim to discover planets.
-- **[Blackclaw](https://github.com/mozrin/blackclaw)** · A set of read-only SDKs for Daybreak’s public game data, built from a shared OpenAPI contract. The repo includes runnable examples across languages and a standalone Godot Census browser.
+- **[Blackclaw](https://github.com/mozrin/blackclaw)** · *In progress.* A set of read-only SDKs for Daybreak’s public game data, built from a shared OpenAPI contract. The repo includes runnable examples across languages and a standalone Godot Census browser.
 - **[Universal Timestamp](https://github.com/mozrin/universal_timestamp)** · An MIT-licensed C library for UTC timestamps with nanosecond precision and no runtime dependencies. A small library for a problem that stops being small once you move across platforms.
+
+### In progress · source not public
+
+- **MHP** · An independent runtime written in portable C11, aiming to run existing PHP applications without modification.
+- **Moznix** · A C-first, command-line operating system for x86-64 mini PCs, with the goal of hosting container workloads.
 
 ## A little about me
 
