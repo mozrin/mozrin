@@ -12,16 +12,15 @@ Projects and experiments I share here:
 - [Grimreach](https://github.com/mozrin/grimreach) is my public fantasy-world monorepo: a native Godot client, an authoritative Go server, and a separate analytics client. Read the [wiki](https://github.com/mozrin/grimreach/wiki), fork it, or propose an idea through an issue.
 
 ## 🕰️ My Journey
-- 🐴 **1970s** - I grew up on a small cattle ranch in Oklahoma and learned to be a farmer. (ask me about my family)
-- 🕹️ **1980s** — Wrote commercial software for the **Commodore VIC-20**.
+- 🐴 **1970s** - I grew up on a small farm in Oklahoma and learned to be a problem solver. (ask me about my family)
+- 🕹️ **1980s** — Wrote limited commercial software for the **Commodore VIC-20**.
 - 💾 **DOS & Windows Era** — Built with **FoxPro, C, C++, MASM, Clipper, dBase**, and more.
-- 🏢 **IBM World** — Co-authored a product in **IBM Basic Compiler 1.0**, deployed to hundreds of businesses.
 - 🏥 **Healthcare Tech** — Wrote C code to process insurance claims.
 - 📓 **Lotus Notes** — Joined Lotus Consulting, later absorbed into IBM.
-- 💼 **IBM Years** — Continued consulting until branching out independently.
+- 💼 **IBM Years** — Continued consulting in their Fortune 20 and government groups, until branching out independently.
 - 🚀 **Private Consulting Firm** — Founded my own practice 23 years ago, serving global clients.
-- 🌐 **Modern Stacks** — Expert in **Laravel, Flutter/Dart, PHP, Python**, and others that I hate like **React** and **NextJS**.
-- 👨‍🏫 **Teaching** - During the first 12 years of owning my own business, I supplimented my income with teaching. (math, english, science)
+- 🌐 **Modern Stacks** — Expert in **Laravel, Flutter/Dart, PHP, Python**, and others; including woring with AI like no vibe coder can do for you.
+- 👨‍🏫 **Teaching** - During the first 12 years of owning my own business, I supplimented my income with teaching. (math, english, science, and music)
 
 ---
 
@@ -29,31 +28,44 @@ Projects and experiments I share here:
 - Officially **retired**, but still coding daily.  
 - Can be **coaxed away** from pet projects for opportunities that:  
   - Teach me something new  
-  - Allow me to teach others  
+  - Allow me to teach others
 - Not driven by money — driven by **teaching, learning, and sharing knowledge**.  
+- Authored a proprietary AI harness that can take your ideas to reality with my experience and AI's speed.
 
 ---
 
 ## 🏆 Fun Facts
-- Contributor to the **GitHub Arctic Code Vault**.  
+- Contributor to the **GitHub Arctic Code Vault**. (who isn't 😂)
 - Writing code since the **1980s** — that’s over four decades of experience.
-- Equally at home in **low-level assembly** and **modern cloud-native stacks**.
+- Equally at home in **low-level assembly** and **modern cloud-native stacks**. 
+- **AI Expert** .. PERIOD
 - Very good at billiards ... let's play! 🎱
-- I own a fish farm in Thailand 🐟🐟🐟🐟🐟
-- I own a cafe and restaurant in Thailand food 🦐🍄‍🟫🦑🐟🥭
-- I have been to 5 of 7 continents, 17 countries, (in the USA) 47 of 50 states and over 30 national parks. 🧳🗺️
-- I have an apartment/home laboratory in Bangkok, Thailand.📍
-- When I am not travelling, I can be found at my home in Oklahoma.📍
+- We own a fish farm in Thailand 🐟🐟🐟🐟🐟
+- We own a cafe and restaurant in Thailand 🦐🍄‍🟫🦑🐟🥭
+- I have been to 5 of 7 continents, 17 countries, (in the USA) 47 of 50 states and over 35 national parks. 🧳🗺️
+- I love big cities and have lived in Boston, London, and Bangkok so far.📍
+- When I am not travelling, I can be found at my home in Oklahoma or my other home in Thailand.📍
 - We have six cows that are basically pets and/or glorified lawnmowers 🐄🐄🐄🐄🐄🐄
 
 ---
 
 ## 📬 Connect
 - GitHub: [@mozrin](https://github.com/mozrin)  
-- Email: [mozrin@gmail.com](mailto:mozrin@gmail.com)  
-- Resume: [resumes.mozrin.com](http://resumes.mozrin.com)  
+- Email: [mozrin@gmail.com](mailto:mozrin@gmail.com)
 - Moztopia Enterprises: [@moztopia](https://github.com/moztopia)  
 - Personal Website: [www.mozrin.com](https://www.mozrin.com)  
+
+## 💪 Work with me
+
+I’m retired, but I still love building software. I choose projects because the work interests me and there’s something worth building or learning. I’m not in it for the money. If the project is a good fit, I don’t want price to be the thing that gets in the way.
+
+If you’d like to hire me or check my availability, email me (mailto:mozrin@gmail.com) a few lines about what you’re working on and when you need help. My AI assistant, Dolly, handles scheduling and will get you in front of me as soon as she can.
+
+I bill hourly for one-off work of a day or less. If you book me for a week, US$2,500 gets you at least 60 hours of my time. A month is US$6,500 for 260 hours. I’m also open to the right full-time remote role.
+
+I work Monday through Friday on Thailand time (UTC+7). I wrap up at 3 p.m. on Fridays, and I keep my weekends free. I can make the occasional call outside my normal hours, but I’m not signing up for a standing 3 a.m. Monday meeting just so everyone can be in the room. Send me the transcript instead. Dolly will pull out what I need to know, and I’ll get back to you.
+
+Fair warning: if your project gets its hooks into me, a 60-hour week can turn into 100. I don’t bill by the hour for anything longer than a day, so that’s my problem, not yours. 😉
 
 ---
 
