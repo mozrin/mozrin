@@ -28,12 +28,12 @@ I’m retired, but I still love building software. I pick projects for the work 
 
 | Engagement | Terms |
 | --- | --- |
-| An hour or a day | Hourly |
-| A week | **US$2,500** for at least **60 hours** |
-| A month | **US$6,500** for **260 hours** |
+| An hour or a day | **US$80/hour** |
+| A week | **US$2,500** for at least **50 hours** |
+| A month | **US$6,500** for **240 hours** |
 
 I’m also open to the right full-time remote role. I work asynchronously, Monday through Friday on Thailand time (UTC+7), wrap up at 3 p.m. Fridays and keep my weekends free. I can make the occasional cross-time-zone call. For a standing 3 a.m. Monday meeting, send me the transcript instead. Dolly will pull out what I need to know, and I’ll get back to you.
 
-Fair warning: if your project gets its hooks into me, a 60-hour week can turn into 100. I don’t bill by the hour for anything longer than a day, so that’s my problem, not yours. 😉
+Fair warning: if your project gets its hooks into me, a 50-hour week can turn into 100. I don’t bill by the hour for anything longer than a day, so that’s my problem, not yours. 😉
 
 **[Email me about your project](mailto:mozrin@gmail.com)** with a few lines about what you’re building and when you need help. My AI assistant, Dolly, handles scheduling.
