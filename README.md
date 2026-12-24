@@ -25,7 +25,7 @@ I’m a good fit when you need to turn a messy idea into working software, impro
 
 ## A little about me
 
-I started writing commercial software on a VIC-20, wrote C to process healthcare claims, consulted at Lotus and IBM, and went on to run my own practice. These days I’m just as happy in Laravel, Flutter or Python as I am back in C. I’ve also taught math, science, English and music. I still like explaining how something works almost as much as I like building it.
+I started writing commercial software on a VIC-20, wrote C to process healthcare claims, worked at Lotus and IBM, and went on to run my own practice. These days I’m just as happy in Laravel, Flutter or Python as I am back in C. I’ve also taught math, science, English and music. I still like explaining how something works almost as much as I like building it.
 
 I live in Thailand, where my family runs a fish farm and a café. If we meet in person, I’m probably up for a game of pool.
 
