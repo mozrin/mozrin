@@ -45,7 +45,7 @@ Globally mobile and available for remote work in any time zone, including focuse
       <a href="https://github.com/mozrin/tess-candidate-finder/blob/main/README.md">Workflow</a> · <a href="https://github.com/mozrin/tess-candidate-finder/blob/main/Makefile">Reproduce</a> · <a href="https://github.com/mozrin/tess-candidate-finder/blob/main/docs/en/limitations.md">Limitations</a></td>
   </tr>
   <tr>
-    <td align="center" width="104"><a href="https://github.com/mozrin/universal-timestamp"><img src="https://raw.githubusercontent.com/mozrin/universal-timestamp/0b608cef8a3da9d333688af7091830b33c5126d1/universal_timestamp_logo.png" alt="Universal Timestamp logo" width="88" height="88"></a></td>
+    <td align="center" width="104"><a href="https://github.com/mozrin/universal-timestamp"><img src="https://raw.githubusercontent.com/mozrin/universal-timestamp/7c96f07840ba171e081c4effd9c51a350d600bd8/assets/logo.png" alt="Universal Timestamp logo" width="88" height="88"></a></td>
     <td><strong><a href="https://github.com/mozrin/universal-timestamp">Universal Timestamp</a></strong><br>
       <sub>MIT · C / Portable systems library</sub><br>
       Cross-platform UTC timestamps with nanosecond precision and zero runtime dependencies.<br>
