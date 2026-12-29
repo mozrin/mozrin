@@ -22,21 +22,28 @@ Compare two API contracts, identify affected clients, and reproduce a breaking r
 
 **Inspect or reproduce:** [72-second walkthrough](https://github.com/mozrin/api-contract-inspector/blob/0.1.2/assets/reviewer-walkthrough.gif) · [Reproduce the proof](https://github.com/mozrin/api-contract-inspector/blob/0.1.2/docs/Reviewer-walkthrough.md) · [Quickstart wiki](https://github.com/mozrin/api-contract-inspector/wiki/Quickstart) · [Regression PR #10](https://github.com/mozrin/api-contract-inspector/pull/10) · [Release 0.1.2](https://github.com/mozrin/api-contract-inspector/releases/tag/0.1.2)
 
-### 02 / [Blackclaw](https://github.com/mozrin/blackclaw)
+### 02 / [GeoLookup](https://github.com/mozrin/geolookup)
+**Released · v0.9.0 (Leif)** · `PHP` `Laravel` `SQLite / FTS5` `Geospatial lookup`
+
+Local administrative location lookup without requiring a hosted geocoding service: type-ahead name and postal searches, variable-depth country hierarchies, and coordinate-to-boundary lookup with polygon containment (including holes and antimeridian handling). The PHP package retains the Composer identity `moztopia/geolookup`; an optional HTTP API exposes an OpenAPI contract. National data packs and an automated installer are not yet shipped.
+
+**Inspect or build:** [Source and release](https://github.com/mozrin/geolookup/tree/0.9.0) · [Documentation wiki](https://github.com/mozrin/geolookup/wiki) · [Project website](https://geolookup.mozrin.com)
+
+### 03 / [Blackclaw](https://github.com/mozrin/blackclaw)
 **In progress** · `OpenAPI` `SDK generation` `Contract verification`
 
 Read-only SDKs for public Daybreak game data, derived from one shared API contract. The engineering evidence is the design, the generation and verification process, and the explicit coverage boundaries.
 
 **Inspect the evidence:** [API contract](https://github.com/mozrin/blackclaw/blob/develop/openapi/census.yaml) · [Generation and verification](https://github.com/mozrin/blackclaw/blob/fcc4d30973274d920d2b46b15133228756de1636/openapi/README.md) · [Coverage and limitations](https://github.com/mozrin/blackclaw/blob/develop/openapi/COVERAGE.md)
 
-### 03 / [TESS Candidate Finder](https://github.com/mozrin/tess-candidate-finder)
+### 04 / [TESS Candidate Finder](https://github.com/mozrin/tess-candidate-finder)
 **Released · v1.0.1** · `Python` `Scientific computing` `Reproducible validation`
 
 Screens real TESS light curves for periodic transit-like signals. **10/10 published periods recovered** in the documented confirmed-planet validation set. Candidate signals require independent follow-up; they are not confirmed discoveries.
 
 **Reproduce the work:** [Workflow and validation](https://github.com/mozrin/tess-candidate-finder/blob/main/README.md) · [Make targets](https://github.com/mozrin/tess-candidate-finder/blob/main/Makefile) · [Limitations](https://github.com/mozrin/tess-candidate-finder/blob/main/docs/en/limitations.md)
 
-### 04 / [Universal Timestamp](https://github.com/mozrin/universal_timestamp)
+### 05 / [Universal Timestamp](https://github.com/mozrin/universal_timestamp)
 **MIT-licensed** · `C` `Systems programming` `Portable libraries`
 
 A cross-platform UTC timestamp library with nanosecond precision and **zero runtime dependencies**. The interface, implementation and tests are available to inspect.
