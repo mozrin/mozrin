@@ -15,40 +15,43 @@ Globally mobile and available for remote work in any time zone, including focuse
 
 ## Selected engineering work
 
-### 01 / [API Contract Inspector](https://github.com/mozrin/api-contract-inspector)
-**Released · v0.1.2 (Twiki)** · `PHP` `Laravel` `OpenAPI 3.1` `Contract verification`
-
-Compare two API contracts, identify affected clients, and reproduce a breaking request. The locally verified demonstration generates the same client test for an optional-property change: **HTTP 201 on the baseline, 400 on the candidate** with a type error at `/priority`. The annotation-only false-positive correction is separately demonstrated. These are disposable synthetic HTTP fixtures; real API CI adoption is the next milestone.
-
-**Inspect or reproduce:** [72-second walkthrough](https://github.com/mozrin/api-contract-inspector/blob/0.1.2/assets/reviewer-walkthrough.gif) · [Reproduce the proof](https://github.com/mozrin/api-contract-inspector/blob/0.1.2/docs/Reviewer-walkthrough.md) · [Quickstart wiki](https://github.com/mozrin/api-contract-inspector/wiki/Quickstart) · [Regression PR #10](https://github.com/mozrin/api-contract-inspector/pull/10) · [Release 0.1.2](https://github.com/mozrin/api-contract-inspector/releases/tag/0.1.2)
-
-### 02 / [GeoLookup](https://github.com/mozrin/geolookup)
-**Released · v0.9.0 (Leif)** · `PHP` `Laravel` `SQLite / FTS5` `Geospatial lookup`
-
-Local administrative location lookup without requiring a hosted geocoding service: type-ahead name and postal searches, variable-depth country hierarchies, and coordinate-to-boundary lookup with polygon containment (including holes and antimeridian handling). The PHP package retains the Composer identity `moztopia/geolookup`; an optional HTTP API exposes an OpenAPI contract. National data packs and an automated installer are not yet shipped.
-
-**Inspect or build:** [Source and release](https://github.com/mozrin/geolookup/tree/0.9.0) · [Documentation wiki](https://github.com/mozrin/geolookup/wiki) · [Project website](https://geolookup.mozrin.com)
-
-### 03 / [Blackclaw](https://github.com/mozrin/blackclaw)
-**In progress** · `OpenAPI` `SDK generation` `Contract verification`
-
-Read-only SDKs for public Daybreak game data, derived from one shared API contract. The engineering evidence is the design, the generation and verification process, and the explicit coverage boundaries.
-
-**Inspect the evidence:** [API contract](https://github.com/mozrin/blackclaw/blob/develop/openapi/census.yaml) · [Generation and verification](https://github.com/mozrin/blackclaw/blob/fcc4d30973274d920d2b46b15133228756de1636/openapi/README.md) · [Coverage and limitations](https://github.com/mozrin/blackclaw/blob/develop/openapi/COVERAGE.md)
-
-### 04 / [TESS Candidate Finder](https://github.com/mozrin/tess-candidate-finder)
-**Released · v1.0.1** · `Python` `Scientific computing` `Reproducible validation`
-
-Screens real TESS light curves for periodic transit-like signals. **10/10 published periods recovered** in the documented confirmed-planet validation set. Candidate signals require independent follow-up; they are not confirmed discoveries.
-
-**Reproduce the work:** [Workflow and validation](https://github.com/mozrin/tess-candidate-finder/blob/main/README.md) · [Make targets](https://github.com/mozrin/tess-candidate-finder/blob/main/Makefile) · [Limitations](https://github.com/mozrin/tess-candidate-finder/blob/main/docs/en/limitations.md)
-
-### 05 / [Universal Timestamp](https://github.com/mozrin/universal_timestamp)
-**MIT-licensed** · `C` `Systems programming` `Portable libraries`
-
-A cross-platform UTC timestamp library with nanosecond precision and **zero runtime dependencies**. The interface, implementation and tests are available to inspect.
-
-**Inspect or build:** [API and build guide](https://github.com/mozrin/universal_timestamp/blob/main/README.md) · [Specification](https://github.com/mozrin/universal_timestamp/blob/main/wiki-to-copy/specification.md) · [Tests](https://github.com/mozrin/universal_timestamp/tree/main/test)
+<table>
+  <tr>
+    <td align="center" width="104"><a href="https://github.com/mozrin/api-contract-inspector"><img src="https://raw.githubusercontent.com/mozrin/api-contract-inspector/758ae9b185001a5d0cd7e3c95ddac7540fb5abc2/assets/logo.png" alt="API Contract Inspector logo" width="88" height="88"></a></td>
+    <td><strong><a href="https://github.com/mozrin/api-contract-inspector">API Contract Inspector</a></strong><br>
+      <sub>v0.1.2 · Twiki · PHP / Laravel / OpenAPI</sub><br>
+      Detect API breaking changes and reproduce them as tests. Verified demo: the same request returns <strong>201 → 400</strong> after an optional-property type change.<br>
+      <a href="https://github.com/mozrin/api-contract-inspector/blob/0.1.2/assets/reviewer-walkthrough.gif">72-second demo</a> · <a href="https://github.com/mozrin/api-contract-inspector/blob/0.1.2/docs/Reviewer-walkthrough.md">Reproduce</a> · <a href="https://github.com/mozrin/api-contract-inspector/releases/tag/0.1.2">Release</a></td>
+  </tr>
+  <tr>
+    <td align="center" width="104"><a href="https://github.com/mozrin/geolookup"><img src="https://raw.githubusercontent.com/mozrin/geolookup/25cc4e0cb41ef033576d2d6d8559b0038d57aece/logo.png" alt="GeoLookup logo" width="88" height="88"></a></td>
+    <td><strong><a href="https://github.com/mozrin/geolookup">GeoLookup</a></strong><br>
+      <sub>v0.9.0 · Leif · PHP / SQLite / Geospatial</sub><br>
+      Local administrative address, postal and coordinate lookup. Extensible country/region hierarchy; national data packs are planned.<br>
+      <a href="https://geolookup.mozrin.com">Website</a> · <a href="https://github.com/mozrin/geolookup/wiki">Docs</a> · <a href="https://github.com/mozrin/geolookup/tree/0.9.0">Release</a></td>
+  </tr>
+  <tr>
+    <td align="center" width="104"><a href="https://github.com/mozrin/blackclaw"><img src="https://raw.githubusercontent.com/mozrin/blackclaw/fcc4d30973274d920d2b46b15133228756de1636/assets/logo.png" alt="Blackclaw logo" width="88" height="88"></a></td>
+    <td><strong><a href="https://github.com/mozrin/blackclaw">Blackclaw</a></strong><br>
+      <sub>In development · OpenAPI / SDK generation</sub><br>
+      Multi-language read-only SDKs for public Daybreak game data, generated and verified against one shared API contract.<br>
+      <a href="https://github.com/mozrin/blackclaw/blob/develop/openapi/census.yaml">API contract</a> · <a href="https://github.com/mozrin/blackclaw/blob/fcc4d30973274d920d2b46b15133228756de1636/openapi/README.md">Verification</a> · <a href="https://github.com/mozrin/blackclaw/blob/develop/openapi/COVERAGE.md">Coverage</a></td>
+  </tr>
+  <tr>
+    <td align="center" width="104"><a href="https://github.com/mozrin/tess-candidate-finder"><img src="https://raw.githubusercontent.com/mozrin/mozrin/b8eea678caf4707b6039b2ca5ccd26a11caee8e5/tess-candidate-finder-logo.svg" alt="TESS Candidate Finder logo" width="88" height="88"></a></td>
+    <td><strong><a href="https://github.com/mozrin/tess-candidate-finder">TESS Candidate Finder</a></strong><br>
+      <sub>v1.0.1 · Spark · Python / Scientific computing</sub><br>
+      Screen public TESS light curves for transit-like signals. <strong>10/10</strong> published periods recovered in the confirmed-planet validation set; candidates are not discoveries.<br>
+      <a href="https://github.com/mozrin/tess-candidate-finder/blob/main/README.md">Workflow</a> · <a href="https://github.com/mozrin/tess-candidate-finder/blob/main/Makefile">Reproduce</a> · <a href="https://github.com/mozrin/tess-candidate-finder/blob/main/docs/en/limitations.md">Limitations</a></td>
+  </tr>
+  <tr>
+    <td align="center" width="104"><a href="https://github.com/mozrin/universal-timestamp"><img src="https://raw.githubusercontent.com/mozrin/universal-timestamp/0b608cef8a3da9d333688af7091830b33c5126d1/universal_timestamp_logo.png" alt="Universal Timestamp logo" width="88" height="88"></a></td>
+    <td><strong><a href="https://github.com/mozrin/universal-timestamp">Universal Timestamp</a></strong><br>
+      <sub>MIT · C / Portable systems library</sub><br>
+      Cross-platform UTC timestamps with nanosecond precision and zero runtime dependencies.<br>
+      <a href="https://github.com/mozrin/universal-timestamp/blob/main/README.md">Build guide</a> · <a href="https://github.com/mozrin/universal-timestamp/blob/main/wiki-to-copy/specification.md">Specification</a> · <a href="https://github.com/mozrin/universal-timestamp/tree/main/test">Tests</a></td>
+  </tr>
+</table>
 
 ---
 
