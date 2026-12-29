@@ -7,7 +7,7 @@ I build reliable software, solve difficult technical problems and help teams get
 
 Globally mobile and available for remote work in any time zone, including focused consulting, short implementation projects, hands-on development and longer-term engineering leadership.
 
-**[Download my résumé (PDF)](./James-Hunter-Resume.pdf)** · [Email](mailto:mozrin@gmail.com) · [LinkedIn](https://www.linkedin.com/in/mozrin/) · [X](https://x.com/mozrin) · [Bluesky](https://bsky.app/profile/mozrin.bsky.social)
+**[Download my résumé (PDF)](./James-Hunter-Resume.pdf)** · [Email](mailto:mozrin@gmail.com) · [LinkedIn](https://www.linkedin.com/in/mozrin/) · [X](https://x.com/mozrin) · [Bluesky](https://bsky.app/profile/mozrin.bsky.social) · [Mastodon](https://mastodon.social/@mozrin)
 
 [Public work](#selected-engineering-work) · [Engineering method](#my-approach-to-ai-native-engineering) · [Technology map](#technology-map) · [Work with me](#work-with-me)
 
