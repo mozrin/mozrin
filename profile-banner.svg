@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 280" width="1000" height="280" role="img" aria-labelledby="title desc">
+  <title id="title">Engineering with intent</title>
+  <desc id="desc">An original technical blueprint banner: a disciplined workflow from design to build to verification.</desc>
+  <defs>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#30475d" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="bg" x1="0" x2="100%" y1="0" y2="100%">
+      <stop offset="0" stop-color="#101d2e"/>
+      <stop offset="1" stop-color="#162c40"/>
+    </linearGradient>
+    <linearGradient id="accent"><stop stop-color="#64cdc0"/><stop offset="1" stop-color="#f3bf70"/></linearGradient>
+  </defs>
+  <rect width="1000" height="280" rx="16" fill="url(#bg)"/>
+  <rect x="560" y="1" width="439" height="278" rx="15" fill="url(#grid)" opacity=".55"/>
+  <rect x="36" y="42" width="4" height="175" rx="2" fill="url(#accent)"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="60" y="56" font-size="16" font-weight="bold" letter-spacing="2.5" fill="#64cdc0">JAMES HUNTER</text>
+    <text x="60" y="114" font-size="52" font-weight="bold" fill="#f5f8fb">Engineering</text>
+    <text x="60" y="174" font-size="52" font-weight="bold" fill="#f3bf70">with intent.</text>
+    <text x="62" y="216" font-size="17" letter-spacing=".7" fill="#cbd8e4">AI-FIRST ENGINEERING  /  SOFTWARE ARCHITECTURE</text>
+  </g>
+  <g stroke="#5d8199" fill="none" stroke-width="2">
+    <path d="M612 83H715V176H828" stroke-dasharray="5 5"/>
+    <path d="M623 96H694V161H815" stroke="#64cdc0"/>
+    <path d="M803 151L815 161L803 171" stroke="#64cdc0"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" letter-spacing="1.5">
+    <rect x="578" y="55" width="125" height="50" rx="7" fill="#172d42" stroke="#64cdc0" stroke-width="2"/>
+    <circle cx="594" cy="80" r="4" fill="#64cdc0"/>
+    <text x="607" y="85" fill="#eff7fb">DESIGN</text>
+    <rect x="666" y="124" width="125" height="50" rx="7" fill="#172d42" stroke="#7fa1b6" stroke-width="2"/>
+    <circle cx="682" cy="149" r="4" fill="#7fa1b6"/>
+    <text x="695" y="154" fill="#eff7fb">BUILD</text>
+    <rect x="813" y="145" width="145" height="50" rx="7" fill="#172d42" stroke="#f3bf70" stroke-width="2"/>
+    <path d="M830 168l5 5 10-12" stroke="#f3bf70" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+    <text x="852" y="175" fill="#eff7fb">VERIFY</text>
+  </g>
+  <path d="M572 229H958" stroke="#30475d" stroke-width="1"/>
+  <text x="958" y="248" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="1.9" font-weight="bold" fill="#94a9b8">ARCHITECTURE  /  EVIDENCE</text>
+</svg>
