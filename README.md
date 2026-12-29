@@ -9,30 +9,32 @@ Globally mobile and available for remote work in any time zone, including focuse
 
 **[Download my résumé (PDF)](./James-Hunter-Resume.pdf)** · [Email](mailto:mozrin@gmail.com) · [LinkedIn](https://www.linkedin.com/in/mozrin/) · [X](https://x.com/mozrin)
 
+[Public work](#selected-engineering-work) · [Engineering method](#my-approach-to-ai-native-engineering) · [Technology map](#technology-map) · [Work with me](#work-with-me)
+
 ---
 
 ## Selected engineering work
 
 ### 01 / [Blackclaw](https://github.com/mozrin/blackclaw)
-**In progress** · API architecture / OpenAPI / multi-language SDKs
+**In progress** · `OpenAPI` `SDK generation` `Contract verification`
 
-Read-only SDKs for public Daybreak game data, generated from one shared API contract. The interesting part is not just the SDKs: the contract, fixtures and coverage are inspectable, so a reviewer can see what is designed, what is verified and what remains unproven.
+Read-only SDKs for public Daybreak game data, derived from one shared API contract. The engineering evidence is the design, the generation and verification process, and the explicit coverage boundaries.
 
-[API contract](https://github.com/mozrin/blackclaw/blob/develop/openapi/census.yaml) · [Generation and verification](https://github.com/mozrin/blackclaw/blob/fcc4d30973274d920d2b46b15133228756de1636/openapi/README.md) · [Coverage and limitations](https://github.com/mozrin/blackclaw/blob/develop/openapi/COVERAGE.md)
+**Inspect the evidence:** [API contract](https://github.com/mozrin/blackclaw/blob/develop/openapi/census.yaml) · [Generation and verification](https://github.com/mozrin/blackclaw/blob/fcc4d30973274d920d2b46b15133228756de1636/openapi/README.md) · [Coverage and limitations](https://github.com/mozrin/blackclaw/blob/develop/openapi/COVERAGE.md)
 
 ### 02 / [TESS Candidate Finder](https://github.com/mozrin/tess-candidate-finder)
-**Released · v1.0.1** · Python / scientific computing / reproducible validation
+**Released · v1.0.1** · `Python` `Scientific computing` `Reproducible validation`
 
-Screens real TESS light curves for periodic transit-like signals. The documented acceptance suite recovers the published periods of all ten known planets in its validation set. Candidate signals require independent follow-up; they are not confirmed discoveries.
+Screens real TESS light curves for periodic transit-like signals. **10/10 published periods recovered** in the documented confirmed-planet validation set. Candidate signals require independent follow-up; they are not confirmed discoveries.
 
-[Workflow and validation](https://github.com/mozrin/tess-candidate-finder/blob/main/README.md) · [Limitations](https://github.com/mozrin/tess-candidate-finder/blob/main/docs/en/limitations.md)
+**Reproduce the work:** [Workflow and validation](https://github.com/mozrin/tess-candidate-finder/blob/main/README.md) · [Make targets](https://github.com/mozrin/tess-candidate-finder/blob/main/Makefile) · [Limitations](https://github.com/mozrin/tess-candidate-finder/blob/main/docs/en/limitations.md)
 
 ### 03 / [Universal Timestamp](https://github.com/mozrin/universal_timestamp)
-**MIT-licensed** · C / systems programming / portable libraries
+**MIT-licensed** · `C` `Systems programming` `Portable libraries`
 
-A cross-platform UTC timestamp library with nanosecond precision and zero runtime dependencies. The interface, implementation and tests are available to inspect.
+A cross-platform UTC timestamp library with nanosecond precision and **zero runtime dependencies**. The interface, implementation and tests are available to inspect.
 
-[API and build guide](https://github.com/mozrin/universal_timestamp/blob/main/README.md) · [Specification](https://github.com/mozrin/universal_timestamp/blob/main/wiki-to-copy/specification.md) · [Tests](https://github.com/mozrin/universal_timestamp/tree/main/test)
+**Inspect or build:** [API and build guide](https://github.com/mozrin/universal_timestamp/blob/main/README.md) · [Specification](https://github.com/mozrin/universal_timestamp/blob/main/wiki-to-copy/specification.md) · [Tests](https://github.com/mozrin/universal_timestamp/tree/main/test)
 
 ---
 
@@ -48,17 +50,26 @@ I use AI coding agents as engineering collaborators. My responsibility is to def
 
 Blackclaw illustrates this approach publicly: [contract](https://github.com/mozrin/blackclaw/blob/develop/openapi/census.yaml) → [generators and fixture verification](https://github.com/mozrin/blackclaw/blob/fcc4d30973274d920d2b46b15133228756de1636/openapi/README.md) → [documented coverage](https://github.com/mozrin/blackclaw/blob/develop/openapi/COVERAGE.md). I care about making the work repeatable, not generating code for its own sake.
 
-## What I bring to a team
+## Technology map
 
-- **Architecture & delivery:** business systems, API-first design, modernization, complex troubleshooting, technical leadership and stakeholder collaboration.
-- **Applications:** PHP / Laravel (11–13), Flutter / Dart, JavaScript / TypeScript, React and Python; web, mobile and cross-platform software.
-- **Systems & data:** C, SQL, MySQL / MariaDB, PostgreSQL, Redis, REST and OpenAPI.
-- **Engineering operations:** AI agent workflows, code review, automated tests, Git / GitHub, Linux, Docker and Cloudflare.
-- **Consulting & coaching:** working directly with clients and engineers from the first conversation through implementation and handoff.
+I choose tools to fit the problem. Here is how my engineering toolkit breaks down by responsibility.
 
-I choose the tools that fit the problem, not the other way around.
+| Domain | Core technologies |
+| --- | --- |
+| **Application architecture** | `PHP` `Laravel 11–13` `Flutter` `Dart` `JavaScript` `TypeScript` `React` |
+| **Systems & data** | `C` `Python` `SQL` `MySQL` `MariaDB` `PostgreSQL` `Redis` |
+| **Interfaces & integration** | `REST` `OpenAPI` `API-first design` |
+| **AI & delivery** | `AI agent workflows` `Automated tests` `Code review` `Git` `GitHub` |
+| **Infrastructure** | `Linux` `Docker` `Cloudflare` |
 
-## Let’s work together
+### Where I can help
+
+- Architecture and modernization of business systems; troubleshooting difficult application, data and infrastructure problems.
+- Hands-on development of web, mobile and cross-platform software.
+- AI-native engineering workflows, technical leadership and stakeholder collaboration.
+- Consulting and coaching, from the first conversation through implementation and handoff.
+
+## Work with me
 
 I enjoy solving real problems. If you need someone who brings experienced engineering judgment and still gets hands-on, I’m happy to talk.
 
