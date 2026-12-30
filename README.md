@@ -24,14 +24,28 @@ Globally mobile and available for remote work in any time zone, including focuse
       <a href="https://github.com/mozrin/api-contract-inspector/blob/0.1.2/assets/reviewer-walkthrough.gif">72-second demo</a> · <a href="https://github.com/mozrin/api-contract-inspector/blob/0.1.2/docs/Reviewer-walkthrough.md">Reproduce</a> · <a href="https://github.com/mozrin/api-contract-inspector/releases/tag/0.1.2">Release</a></td>
   </tr>
   <tr>
-    <td align="center" width="104"><a href="https://github.com/mozrin/geolookup"><img src="https://raw.githubusercontent.com/mozrin/geolookup/25cc4e0cb41ef033576d2d6d8559b0038d57aece/logo.png" alt="GeoLookup logo" width="88" height="88"></a></td>
+    <td align="center" width="104"><a href="https://github.com/mozrin/geolookup"><img src="./geolookup-logo.svg" alt="GeoLookup logo" width="88" height="88"></a></td>
     <td><strong><a href="https://github.com/mozrin/geolookup">GeoLookup</a></strong><br>
       <sub>v0.9.0 · Leif · PHP / SQLite / Geospatial</sub><br>
       Local administrative address, postal and coordinate lookup. Extensible country/region hierarchy; national data packs are planned.<br>
       <a href="https://geolookup.mozrin.com">Website</a> · <a href="https://github.com/mozrin/geolookup/wiki">Docs</a> · <a href="https://github.com/mozrin/geolookup/tree/0.9.0">Release</a></td>
   </tr>
   <tr>
-    <td align="center" width="104"><a href="https://github.com/mozrin/blackclaw"><img src="https://raw.githubusercontent.com/mozrin/blackclaw/fcc4d30973274d920d2b46b15133228756de1636/assets/logo.png" alt="Blackclaw logo" width="88" height="88"></a></td>
+    <td align="center" width="104"><a href="https://github.com/mozrin/desktop-playground"><img src="./desktop-playground-logo.svg" alt="Desktop Playground logo" width="88" height="88"></a></td>
+    <td><strong><a href="https://github.com/mozrin/desktop-playground">Desktop Playground</a></strong><br>
+      <sub>v1.0.2 · Transom · TypeScript / Node.js</sub><br>
+      A desktop in your browser. Draw in Paint, play Solitaire and organize files on a virtual drive stored locally in your browser.<br>
+      <a href="https://desktop-playground.mozrin.com">Try it</a> · <a href="https://github.com/mozrin/desktop-playground/wiki">App guides</a> · <a href="https://github.com/mozrin/desktop-playground/releases/tag/1.0.2">Release</a></td>
+  </tr>
+  <tr>
+    <td align="center" width="104"><a href="https://github.com/mozrin/2d-space-planner"><img src="./2d-space-planner-logo.svg" alt="2D Space Planner logo" width="88" height="88"></a></td>
+    <td><strong><a href="https://github.com/mozrin/2d-space-planner">2D Space Planner</a></strong><br>
+      <sub>In development · Room layout / Furniture planning</sub><br>
+      A floor planner for farm and house layouts. The first milestone covers arranging furniture on a grid, checking door clearance and exporting plans as SVG or JSON.<br>
+      <a href="https://github.com/mozrin/2d-space-planner/wiki">Project wiki</a> · <a href="https://github.com/mozrin/2d-space-planner#readme">First milestone</a></td>
+  </tr>
+  <tr>
+    <td align="center" width="104"><a href="https://github.com/mozrin/blackclaw"><img src="./blackclaw-logo.png" alt="Blackclaw logo" width="88" height="88"></a></td>
     <td><strong><a href="https://github.com/mozrin/blackclaw">Blackclaw</a></strong><br>
       <sub>In development · OpenAPI / SDK generation</sub><br>
       Multi-language read-only SDKs for public Daybreak game data, generated and verified against one shared API contract.<br>

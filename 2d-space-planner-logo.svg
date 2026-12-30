@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 88 88" role="img" aria-label="2D Space Planner">
+  <rect x="4" y="4" width="80" height="80" rx="16" fill="#153c91"/>
+  <path stroke="#4072c7" d="M24 16v56M34 16v56M44 16v56M54 16v56M64 16v56M16 24h56M16 34h56M16 44h56M16 54h56M16 64h56"/>
+  <path fill="none" stroke="#fff" stroke-width="5" d="M46 72H16V16h56v56h-6M16 46h21"/>
+  <path fill="none" stroke="#83e6ff" stroke-width="2" d="M46 72V52a20 20 0 0 1 20 20"/>
+  <rect x="24" y="24" width="39" height="14" rx="3" fill="#ffbf5b"/>
+  <path stroke="#a64c27" stroke-width="2" d="M28 24v10h31V24M44 24v10"/>
+  <circle cx="31" cy="59" r="7" fill="#83e6ff"/>
+</svg>
