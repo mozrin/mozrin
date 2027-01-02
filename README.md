@@ -37,7 +37,7 @@ Globally mobile and available for remote work in any time zone, including focuse
     <td><strong><a href="https://github.com/mozrin/geolookup">GeoLookup</a></strong><br>
       <sub>v0.9.0 · Leif · PHP / SQLite / Geospatial</sub><br>
       Local administrative address, postal and coordinate lookup. Extensible country/region hierarchy; national data packs are planned.<br>
-      <a href="https://geolookup.mozrin.com">Website</a> · <a href="https://github.com/mozrin/geolookup/wiki">Docs</a> · <a href="https://github.com/mozrin/geolookup/tree/0.9.0">Release</a></td>
+      <a href="https://geolookup.mozrin.com/#demo">Try it</a> · <a href="https://geolookup.mozrin.com">Website</a> · <a href="https://github.com/mozrin/geolookup/wiki">Docs</a> · <a href="https://github.com/mozrin/geolookup/tree/0.9.0">Release</a></td>
   </tr>
   <tr>
     <td align="center" width="104"><a href="https://github.com/mozrin/desktop-playground"><img src="./desktop-playground-logo.svg" alt="Desktop Playground logo" width="88" height="88"></a></td>
