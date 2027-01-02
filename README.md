@@ -21,7 +21,7 @@ Globally mobile and available for remote work in any time zone, including focuse
   <tr>
     <td align="center" width="104"><a href="https://github.com/mozrin/job-orchestrator"><img src="https://raw.githubusercontent.com/mozrin/job-orchestrator/develop/assets/logo.png" alt="Job Orchestrator logo" width="88" height="88"></a></td>
     <td><strong><a href="https://github.com/mozrin/job-orchestrator">Job Orchestrator</a></strong><br>
-      <sub>In development · .NET 10 / Linux / Windows</sub><br>
+      <sub>In development · C# / .NET 10 / Linux / Windows</sub><br>
       A self-hosted system for running jobs across Linux and Windows workers. The goal is to start jobs on a schedule, by hand or from a webhook, then follow their output from one place.<br>
       <a href="https://github.com/mozrin/job-orchestrator#readme">First milestone</a></td>
   </tr>
@@ -58,7 +58,7 @@ Globally mobile and available for remote work in any time zone, including focuse
     <td><strong><a href="https://github.com/mozrin/blackclaw">Blackclaw</a></strong><br>
       <sub>In development · OpenAPI / SDK generation</sub><br>
       Multi-language read-only SDKs for public Daybreak game data, generated and verified against one shared API contract.<br>
-      <a href="https://github.com/mozrin/blackclaw/blob/develop/openapi/census.yaml">API contract</a> · <a href="https://github.com/mozrin/blackclaw/blob/fcc4d30973274d920d2b46b15133228756de1636/openapi/README.md">Verification</a> · <a href="https://github.com/mozrin/blackclaw/blob/develop/openapi/COVERAGE.md">Coverage</a></td>
+      <a href="https://blackclaw.mozrin.com/#try-it">Try it</a> · <a href="https://github.com/mozrin/blackclaw/blob/develop/openapi/census.yaml">API contract</a> · <a href="https://github.com/mozrin/blackclaw/blob/fcc4d30973274d920d2b46b15133228756de1636/openapi/README.md">Verification</a> · <a href="https://github.com/mozrin/blackclaw/blob/develop/openapi/COVERAGE.md">Coverage</a></td>
   </tr>
   <tr>
     <td align="center" width="104"><a href="https://github.com/mozrin/tess-candidate-finder"><img src="https://raw.githubusercontent.com/mozrin/mozrin/b8eea678caf4707b6039b2ca5ccd26a11caee8e5/tess-candidate-finder-logo.svg" alt="TESS Candidate Finder logo" width="88" height="88"></a></td>
