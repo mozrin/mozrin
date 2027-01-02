@@ -9,6 +9,8 @@ Globally mobile and available for remote work in any time zone, including focuse
 
 **[Download my résumé (PDF)](./James-Hunter-Resume.pdf)** · [Email](mailto:mozrin@gmail.com) · [LinkedIn](https://www.linkedin.com/in/mozrin/) · [X](https://x.com/mozrin) · [Bluesky](https://bsky.app/profile/mozrin.bsky.social) · [Mastodon](https://mastodon.social/@mozrin)
 
+> **[Meet Dolly Fields (@dollymoz)](https://github.com/dollymoz)**, the AI development assistant I bring to every assignment. We work through **Doctrine**, my proprietary, enterprise-scale interface for directing AI development. I define what needs to change and what must keep working. Dolly implements the change and runs the checks. I review the code and the results before deciding what ships.
+
 [Public work](#selected-engineering-work) · [Engineering method](#my-approach-to-ai-native-engineering) · [Technology map](#technology-map) · [Work with me](#work-with-me)
 
 ---
@@ -16,6 +18,13 @@ Globally mobile and available for remote work in any time zone, including focuse
 ## Selected engineering work
 
 <table>
+  <tr>
+    <td align="center" width="104"><a href="https://github.com/mozrin/job-orchestrator"><img src="./relay-job-orchestrator.svg" alt="Relay logo" width="88" height="88"></a></td>
+    <td><strong><a href="https://github.com/mozrin/job-orchestrator">Relay · Job Orchestrator</a></strong><br>
+      <sub>In development · .NET 10 / Linux / Windows</sub><br>
+      A self-hosted system for running jobs across Linux and Windows workers. The goal is to start jobs on a schedule, by hand or from a webhook, then follow their output from one place.<br>
+      <a href="https://github.com/mozrin/job-orchestrator#readme">First milestone</a></td>
+  </tr>
   <tr>
     <td align="center" width="104"><a href="https://github.com/mozrin/api-contract-inspector"><img src="https://raw.githubusercontent.com/mozrin/api-contract-inspector/758ae9b185001a5d0cd7e3c95ddac7540fb5abc2/assets/logo.png" alt="API Contract Inspector logo" width="88" height="88"></a></td>
     <td><strong><a href="https://github.com/mozrin/api-contract-inspector">API Contract Inspector</a></strong><br>
@@ -71,7 +80,7 @@ Globally mobile and available for remote work in any time zone, including focuse
 
 ## My approach to AI-native engineering
 
-I use AI coding agents as engineering collaborators. My responsibility is to define the architecture, establish acceptance criteria and review the evidence before accepting the result.
+I built Doctrine to take the guesswork out of handing a task to an AI agent. For example, if an API changes, I want to know which clients could break and see a test that reproduces the problem.
 
 | Phase | What I expect |
 | --- | --- |
