@@ -19,6 +19,13 @@ Globally mobile and available for remote work in any time zone, including focuse
 
 <table>
   <tr>
+    <td align="center" width="104"><a href="https://github.com/mozrin/computer-museum"><img src="./computer-museum.png" alt="Illustration of a Commodore VIC-20" width="88"></a></td>
+    <td><strong><a href="https://github.com/mozrin/computer-museum">Computer Museum</a></strong><br>
+      <sub>In development · WebAssembly / MOS 6502 assembly / TypeScript</sub><br>
+      Search 12 exhibits, run a 6502 program and click a pixel to see the instruction that drew it. The partial VIC-20 model runs a keyboard demo from RAM.<br>
+      <a href="https://computer-museum.mozrin.com/">Try it</a> · <a href="https://github.com/mozrin/computer-museum">Source</a></td>
+  </tr>
+  <tr>
     <td align="center" width="104"><a href="https://github.com/mozrin/job-orchestrator"><img src="https://raw.githubusercontent.com/mozrin/job-orchestrator/develop/assets/logo.png" alt="Job Orchestrator logo" width="88" height="88"></a></td>
     <td><strong><a href="https://github.com/mozrin/job-orchestrator">Job Orchestrator</a></strong><br>
       <sub>In development · C# / .NET 10 / Linux / Windows</sub><br>
