@@ -51,7 +51,7 @@ Globally mobile and available for remote work in any time zone, including focuse
     <td><strong><a href="https://github.com/mozrin/2d-space-planner">2D Space Planner</a></strong><br>
       <sub>In development · Room layout / Furniture planning</sub><br>
       A floor planner for farm and house layouts. The first milestone covers arranging furniture on a grid, checking door clearance and exporting plans as SVG or JSON.<br>
-      <a href="https://github.com/mozrin/2d-space-planner/wiki">Project wiki</a> · <a href="https://github.com/mozrin/2d-space-planner#readme">First milestone</a></td>
+      <a href="https://2d-space-planner.mozrin.com/">Try it</a> · <a href="https://github.com/mozrin/2d-space-planner/wiki">Project wiki</a> · <a href="https://github.com/mozrin/2d-space-planner#readme">First milestone</a></td>
   </tr>
   <tr>
     <td align="center" width="104"><a href="https://github.com/mozrin/blackclaw"><img src="./blackclaw-logo.png" alt="Blackclaw logo" width="88" height="88"></a></td>
