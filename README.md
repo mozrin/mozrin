@@ -22,8 +22,8 @@ Globally mobile and available for remote work in any time zone, including focuse
     <td align="center" width="104"><a href="https://github.com/mozrin/job-orchestrator"><img src="https://raw.githubusercontent.com/mozrin/job-orchestrator/develop/assets/logo.png" alt="Job Orchestrator logo" width="88" height="88"></a></td>
     <td><strong><a href="https://github.com/mozrin/job-orchestrator">Job Orchestrator</a></strong><br>
       <sub>In development · C# / .NET 10 / Linux / Windows</sub><br>
-      A self-hosted system for running jobs across Linux and Windows workers. The goal is to start jobs on a schedule, by hand or from a webhook, then follow their output from one place.<br>
-      <a href="https://github.com/mozrin/job-orchestrator#readme">First milestone</a></td>
+      A self-hosted job orchestrator with a live Blazor console. Run a workflow across two Linux workers, follow their logs, cancel a job or inspect a failed attempt and its retry.<br>
+      <a href="https://job-orchestrator.mozrin.com/">Try it</a> · <a href="https://github.com/mozrin/job-orchestrator#run-locally">Run locally</a></td>
   </tr>
   <tr>
     <td align="center" width="104"><a href="https://github.com/mozrin/api-contract-inspector"><img src="https://raw.githubusercontent.com/mozrin/api-contract-inspector/758ae9b185001a5d0cd7e3c95ddac7540fb5abc2/assets/logo.png" alt="API Contract Inspector logo" width="88" height="88"></a></td>
