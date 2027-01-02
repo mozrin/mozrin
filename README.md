@@ -19,8 +19,8 @@ Globally mobile and available for remote work in any time zone, including focuse
 
 <table>
   <tr>
-    <td align="center" width="104"><a href="https://github.com/mozrin/job-orchestrator"><img src="./relay-job-orchestrator.svg" alt="Relay logo" width="88" height="88"></a></td>
-    <td><strong><a href="https://github.com/mozrin/job-orchestrator">Relay · Job Orchestrator</a></strong><br>
+    <td align="center" width="104"><a href="https://github.com/mozrin/job-orchestrator"><img src="https://raw.githubusercontent.com/mozrin/job-orchestrator/develop/assets/logo.png" alt="Job Orchestrator logo" width="88" height="88"></a></td>
+    <td><strong><a href="https://github.com/mozrin/job-orchestrator">Job Orchestrator</a></strong><br>
       <sub>In development · .NET 10 / Linux / Windows</sub><br>
       A self-hosted system for running jobs across Linux and Windows workers. The goal is to start jobs on a schedule, by hand or from a webhook, then follow their output from one place.<br>
       <a href="https://github.com/mozrin/job-orchestrator#readme">First milestone</a></td>
